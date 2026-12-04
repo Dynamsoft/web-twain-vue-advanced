@@ -10,7 +10,7 @@
     },
     "dependencies": {
         "vue": "3.5.43",
-        "dwt": "19.5.0",
+        "dwt": "19.5.1",
         "ncp": "2.0.0"
     },
     "devDependencies": {
